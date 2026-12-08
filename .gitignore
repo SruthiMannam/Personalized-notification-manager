@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local application data
+notifications.db
+notifications.db-shm
+notifications.db-wal
+
+# OAuth credentials and tokens
+client_secret.json
+google_token.json
+
+# Editor / OS files
+.DS_Store
+.vscode/
+.idea/

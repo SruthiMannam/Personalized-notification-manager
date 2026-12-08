@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f5f7fb">
+  <title>Personalized Notification Manager</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar">
+    <div class="brand"><div class="brand-mark">N</div><div><strong>NotifyFlow</strong><small>PERSONAL ATTENTION</small></div></div>
+    <div class="side-label">WORKSPACE</div>
+    <nav class="side-nav" aria-label="Main navigation">
+      <button class="nav-item active" data-tab="dashboard"><span>▦</span> Overview</button>
+      <button class="nav-item" data-tab="inbox"><span>▤</span> Notification inbox <b id="unreadBadge">0</b></button>
+      <button class="nav-item" data-tab="settings"><span>◉</span> Priority settings</button>
+      <button class="nav-item" data-tab="demo"><span>＋</span> Try a notification</button>
+      <button class="nav-item" data-tab="integrations"><span>⌘</span> Integrations</button>
+    </nav>
+    <div class="sidebar-note"><div class="note-icon">✦</div><strong>Your attention matters.</strong><p>Decide what deserves to interrupt you. Everything else can wait.</p></div>
+    <div class="sidebar-footer"><span class="online-dot"></span> Local prototype active <small>HCI · CSE 518</small></div>
+  </aside>
+
+  <main class="main-content">
+    <header class="topbar"><div><div class="eyebrow">HUMAN-COMPUTER INTERACTION PROJECT</div><h1 id="pageTitle">Overview</h1></div><div class="top-actions"><span class="local-chip"><i></i> Local & private</span><button class="icon-button" title="Refresh data" onclick="refreshAll()">↻</button></div></header>
+
+    <section id="dashboard" class="page active">
+      <div class="welcome-card"><div><span class="welcome-kicker">YOUR PERSONAL NOTIFICATION SPACE</span><h2>Stay focused on what matters.</h2><p>High priority gets a popup. Medium priority gets a short sound. Low priority stays quietly in your inbox.</p><button class="light-button" onclick="switchTab('settings')">Customize priorities <span>→</span></button></div><div class="welcome-art"><div class="art-circle circle-one"></div><div class="art-circle circle-two"></div><div class="bell">♧</div><div class="art-tag tag-one">High · Popup</div><div class="art-tag tag-two">Low · Silent</div></div></div>
+      <div class="section-title"><div><h2>Your notification activity</h2><p>A quick view of how notifications are being handled.</p></div><span class="updated-label" id="lastUpdated">Updated just now</span></div>
+      <div class="metric-grid">
+        <article class="metric-card"><div class="metric-top"><span class="metric-icon icon-purple">▤</span><span class="metric-label">TOTAL RECEIVED</span></div><strong id="totalCount">0</strong><small>Notifications stored</small></article>
+        <article class="metric-card"><div class="metric-top"><span class="metric-icon icon-red">●</span><span class="metric-label">HIGH PRIORITY</span></div><strong id="highCount">0</strong><small>Interruptive popups</small></article>
+        <article class="metric-card"><div class="metric-top"><span class="metric-icon icon-amber">◖</span><span class="metric-label">MEDIUM PRIORITY</span></div><strong id="mediumCount">0</strong><small>Short sound alerts</small></article>
+        <article class="metric-card"><div class="metric-top"><span class="metric-icon icon-gray">◌</span><span class="metric-label">LOW PRIORITY</span></div><strong id="lowCount">0</strong><small>Silent inbox entries</small></article>
+      </div>
+      <div class="dashboard-lower"><section class="panel recent-panel"><div class="panel-heading"><div><h3>Recent notifications</h3><p>Your latest notification activity</p></div><button class="text-button" onclick="switchTab('inbox')">View inbox →</button></div><div id="recentNotifications" class="notification-list"><div class="empty-state">No notifications yet. Try sending a sample notification.</div></div></section>
+      <section class="panel breakdown-panel"><div class="panel-heading"><div><h3>Delivery breakdown</h3><p>By assigned priority</p></div></div><div id="breakdown" class="breakdown"><div class="empty-state">Your delivery summary will appear here.</div></div><div class="mini-note"><span>✦</span> Your settings apply to new notifications. Previous records keep their original priority.</div></section></div>
+    </section>
+
+    <section id="inbox" class="page">
+      <div class="page-intro"><div><h2>Notification inbox</h2><p>Review, search, and manage the notifications your system has received.</p></div><button class="outline-button" onclick="refreshInbox()">↻ Refresh</button></div>
+      <div class="filter-bar"><label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="Search title, message, or source..."></label><select id="priorityFilter" aria-label="Filter by priority"><option value="">All priorities</option><option>High</option><option>Medium</option><option>Low</option></select><select id="categoryFilter" aria-label="Filter by category"><option value="">All categories</option></select><label class="check-filter"><input type="checkbox" id="unreadFilter"> Unread only</label></div>
+      <div class="inbox-summary" id="inboxSummary">Showing recent notifications</div><div id="inboxNotifications" class="notification-list"><div class="empty-state">Your inbox is empty.</div></div>
+      <div class="inbox-footer"><button class="outline-button danger-button" onclick="clearInbox()">Clear all notifications</button></div>
+    </section>
+
+    <section id="settings" class="page">
+      <div class="page-intro"><div><h2>Priority settings</h2><p>Choose how each category should reach you. You are in control.</p></div><span class="saved-chip">✓ Auto-saves changes</span></div>
+      <div class="priority-guide"><div><span class="priority-symbol high-symbol">!</span><div><strong>High</strong><small>Interrupt me with a popup</small></div></div><div><span class="priority-symbol medium-symbol">♪</span><div><strong>Medium</strong><small>Play a short sound</small></div></div><div><span class="priority-symbol low-symbol">◌</span><div><strong>Low</strong><small>Keep it silent in my inbox</small></div></div></div>
+      <div class="settings-heading"><div><h3>Your categories</h3><p>Changes affect notifications received from now on.</p></div></div><div id="settingsList" class="settings-grid"></div><div class="info-banner"><span>ⓘ</span><p><strong>How this works:</strong> The priority you select is stored with each new notification. Changing a category later will not rewrite your notification history.</p></div>
+    </section>
+
+    <section id="demo" class="page">
+      <div class="page-intro"><div><h2>Test your notification rules</h2><p>Send sample notifications to see how your current preferences behave.</p></div></div>
+      <div class="demo-layout"><section class="panel demo-form-panel"><div class="panel-heading"><div><h3>Create a test notification</h3><p>All fields are stored locally in your prototype database.</p></div></div><form id="demoForm" class="demo-form"><label>Notification category<select id="category" required></select></label><label>Source or application<input id="source" value="Demo" maxlength="80" required></label><label>Notification title<input id="title" value="A notification for you" maxlength="160" required></label><label>Message<textarea id="message" rows="4" maxlength="2000" required>Your project update is ready to review.</textarea></label><button class="primary-button" type="submit">Send test notification <span>→</span></button><div id="result" class="form-feedback" role="status"></div></form></section>
+      <section class="panel sample-panel"><div class="panel-heading"><div><h3>Quick examples</h3><p>Try common notification scenarios.</p></div></div><button class="sample-button" onclick="fill('University','Assignment deadline','Your assignment is due tonight at 11:59 PM.')"><span class="sample-icon">▣</span><span><strong>University deadline</strong><small>Important academic reminder</small></span><b>→</b></button><button class="sample-button" onclick="fill('Calendar','Team meeting','Your team meeting starts in 30 minutes.')"><span class="sample-icon">◷</span><span><strong>Calendar meeting</strong><small>Upcoming scheduled event</small></span><b>→</b></button><button class="sample-button" onclick="fill('Shopping','Special offer','Get 40% off this weekend.')"><span class="sample-icon">◇</span><span><strong>Shopping offer</strong><small>Promotional message</small></span><b>→</b></button><div class="sample-divider"></div><button class="outline-button full-width" onclick="seed()">＋ Load all 8 demo examples</button><p class="sample-disclaimer">Demo examples are fictional and are clearly marked as simulated.</p></section></div>
+    </section>
+
+    <section id="integrations" class="page">
+      <div class="page-intro"><div><h2>Integrations</h2><p>Connect supported notification sources to your personal notification rules.</p></div></div>
+      <div class="integration-grid"><article class="panel integration-card"><div class="integration-icon">⌘</div><div class="integration-heading"><h3>Generic webhook</h3><span class="status-pill">Available</span></div><p>Send events from supported apps or automation tools to your local endpoint.</p><pre>POST /api/webhook
+Content-Type: application/json
+
+{"source":"My App",
+ "category":"University",
+ "title":"Deadline",
+ "message":"Due tonight"}</pre><button class="outline-button" onclick="copyWebhook()">Copy example request</button><div id="copyResult" class="form-feedback"></div></article>
+      <article class="panel integration-card"><div class="integration-icon google-icon">G</div><div class="integration-heading"><h3>Gmail & Google Calendar</h3><span class="optional-pill">Optional setup</span></div><p>Import recent unread Gmail messages and upcoming calendar events using read-only Google API access.</p><ul><li>Requires Google Cloud OAuth credentials.</li><li>Polling is manual and may import duplicates.</li><li>See README for setup instructions.</li></ul><button class="primary-button" onclick="pollGoogle()">Poll Google services</button><div id="googleResult" class="form-feedback" role="status"></div></article>
+      <article class="panel integration-card wide-card"><div class="integration-icon">◉</div><div class="integration-heading"><h3>Browser and macOS delivery</h3><span class="status-pill">Built in</span></div><p>High priority uses a browser notification when permission is granted and a native macOS notification when the server runs on macOS. Medium priority plays a short sound in the browser and a system beep on macOS. Low priority is stored silently.</p><button class="outline-button" onclick="enableBrowser()">Enable browser notifications</button><div id="browserResult" class="form-feedback"></div></article></div>
+      <div class="limitation-note"><strong>Prototype limitation</strong><p>This application does not automatically intercept every notification from arbitrary desktop applications. External sources must connect through their supported APIs, webhooks, or an explicitly configured bridge.</p></div>
+    </section>
+    <footer>NotifyFlow · Personalized Notification Manager · CSE 518 HCI research prototype <span>Version 2.0</span></footer>
+  </main>
+</div>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script src="/static/app.js"></script>
+</body></html>

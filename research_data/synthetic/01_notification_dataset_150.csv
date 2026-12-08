@@ -1,0 +1,151 @@
+notification_id,source,category,title,message,user_assigned_priority,delivery_behavior,is_synthetic
+N001,University Portal,University,Assignment submission deadline is tonight at 11:59 PM,Assignment submission deadline is tonight at 11:59 PM.,High,Popup,True
+N002,LMS,University,Your final exam begins tomorrow at 9 AM,Your final exam begins tomorrow at 9 AM.,High,Popup,True
+N003,Professor Email,University,Your professor needs an urgent response about your submission,Your professor needs an urgent response about your submission.,High,Popup,True
+N004,Bank App,Banking,A suspicious transaction was detected on your account,A suspicious transaction was detected on your account.,High,Popup,True
+N005,Bank App,Banking,Your debit card has been locked for your protection,Your debit card has been locked for your protection.,High,Popup,True
+N006,Calendar App,Calendar,Your interview starts in 10 minutes,Your interview starts in 10 minutes.,High,Popup,True
+N007,Calendar App,Calendar,Your thesis defense starts in 15 minutes,Your thesis defense starts in 15 minutes.,High,Popup,True
+N008,Work Chat,Team messages,The production service is down,The production service is down. Join the incident call.,High,Popup,True
+N009,Work Chat,Team messages,Your approval is blocking the project release,Your approval is blocking the project release.,High,Popup,True
+N010,Email Client,Email,Action required: approve the document before 5 PM,Action required: approve the document before 5 PM.,High,Popup,True
+N011,Email Client,Email,Security alert: a new sign-in was detected,Security alert: a new sign-in was detected.,High,Popup,True
+N012,Airline App,Travel,Your flight gate changed,Your flight gate changed. Boarding begins shortly.,High,Popup,True
+N013,Health App,Health,Your scheduled medication is due now,Your scheduled medication is due now.,High,Popup,True
+N014,Security App,Home security,Your home security alarm was triggered,Your home security alarm was triggered.,High,Popup,True
+N015,University Portal,University,Course registration closes in one hour,Course registration closes in one hour.,High,Popup,True
+N016,Work Chat,Work,Your manager needs the final report before today's deadline,Your manager needs the final report before today's deadline.,High,Popup,True
+N017,Bank App,Banking,A large withdrawal was made from your account,A large withdrawal was made from your account.,High,Popup,True
+N018,Airline App,Travel,Your train delay may cause you to miss your connection,Your train delay may cause you to miss your connection.,High,Popup,True
+N019,Calendar App,Calendar,Your appointment begins in 20 minutes,Your appointment begins in 20 minutes.,High,Popup,True
+N020,Email Client,Email,Your supervisor requested an immediate response,Your supervisor requested an immediate response.,High,Popup,True
+N021,University Portal,University,Assignment submission deadline is tonight at 11:59 PM (sample 21),Assignment submission deadline is tonight at 11:59 PM (sample 21).,High,Popup,True
+N022,LMS,University,Your final exam begins tomorrow at 9 AM (sample 22),Your final exam begins tomorrow at 9 AM (sample 22).,High,Popup,True
+N023,Professor Email,University,Your professor needs an urgent response about your submission (sample 23),Your professor needs an urgent response about your submission (sample 23).,High,Popup,True
+N024,Bank App,Banking,A suspicious transaction was detected on your account (sample 24),A suspicious transaction was detected on your account (sample 24).,High,Popup,True
+N025,Bank App,Banking,Your debit card has been locked for your protection (sample 25),Your debit card has been locked for your protection (sample 25).,High,Popup,True
+N026,Calendar App,Calendar,Your interview starts in 10 minutes (sample 26),Your interview starts in 10 minutes (sample 26).,High,Popup,True
+N027,Calendar App,Calendar,Your thesis defense starts in 15 minutes (sample 27),Your thesis defense starts in 15 minutes (sample 27).,High,Popup,True
+N028,Work Chat,Team messages,The production service is down,The production service is down. Join the incident call (sample 28).,High,Popup,True
+N029,Work Chat,Team messages,Your approval is blocking the project release (sample 29),Your approval is blocking the project release (sample 29).,High,Popup,True
+N030,Email Client,Email,Action required: approve the document before 5 PM (sample 30),Action required: approve the document before 5 PM (sample 30).,High,Popup,True
+N031,Email Client,Email,Security alert: a new sign-in was detected (sample 31),Security alert: a new sign-in was detected (sample 31).,High,Popup,True
+N032,Airline App,Travel,Your flight gate changed,Your flight gate changed. Boarding begins shortly (sample 32).,High,Popup,True
+N033,Health App,Health,Your scheduled medication is due now (sample 33),Your scheduled medication is due now (sample 33).,High,Popup,True
+N034,Security App,Home security,Your home security alarm was triggered (sample 34),Your home security alarm was triggered (sample 34).,High,Popup,True
+N035,University Portal,University,Course registration closes in one hour (sample 35),Course registration closes in one hour (sample 35).,High,Popup,True
+N036,Work Chat,Work,Your manager needs the final report before today's deadline (sample 36),Your manager needs the final report before today's deadline (sample 36).,High,Popup,True
+N037,Bank App,Banking,A large withdrawal was made from your account (sample 37),A large withdrawal was made from your account (sample 37).,High,Popup,True
+N038,Airline App,Travel,Your train delay may cause you to miss your connection (sample 38),Your train delay may cause you to miss your connection (sample 38).,High,Popup,True
+N039,Calendar App,Calendar,Your appointment begins in 20 minutes (sample 39),Your appointment begins in 20 minutes (sample 39).,High,Popup,True
+N040,Email Client,Email,Your supervisor requested an immediate response (sample 40),Your supervisor requested an immediate response (sample 40).,High,Popup,True
+N041,University Portal,University,Assignment submission deadline is tonight at 11:59 PM (sample 41),Assignment submission deadline is tonight at 11:59 PM (sample 41).,High,Popup,True
+N042,LMS,University,Your final exam begins tomorrow at 9 AM (sample 42),Your final exam begins tomorrow at 9 AM (sample 42).,High,Popup,True
+N043,Professor Email,University,Your professor needs an urgent response about your submission (sample 43),Your professor needs an urgent response about your submission (sample 43).,High,Popup,True
+N044,Bank App,Banking,A suspicious transaction was detected on your account (sample 44),A suspicious transaction was detected on your account (sample 44).,High,Popup,True
+N045,Bank App,Banking,Your debit card has been locked for your protection (sample 45),Your debit card has been locked for your protection (sample 45).,High,Popup,True
+N046,Calendar App,Calendar,Your interview starts in 10 minutes (sample 46),Your interview starts in 10 minutes (sample 46).,High,Popup,True
+N047,Calendar App,Calendar,Your thesis defense starts in 15 minutes (sample 47),Your thesis defense starts in 15 minutes (sample 47).,High,Popup,True
+N048,Work Chat,Team messages,The production service is down,The production service is down. Join the incident call (sample 48).,High,Popup,True
+N049,Work Chat,Team messages,Your approval is blocking the project release (sample 49),Your approval is blocking the project release (sample 49).,High,Popup,True
+N050,Email Client,Email,Action required: approve the document before 5 PM (sample 50),Action required: approve the document before 5 PM (sample 50).,High,Popup,True
+N051,Calendar App,Calendar,Your project meeting is scheduled for tomorrow at 2 PM,Your project meeting is scheduled for tomorrow at 2 PM.,Medium,Short sound,True
+N052,Work Chat,Team messages,Your teammate shared an update about the project,Your teammate shared an update about the project.,Medium,Short sound,True
+N053,Email Client,Email,Your professor shared lecture notes for this week,Your professor shared lecture notes for this week.,Medium,Short sound,True
+N054,University Portal,University,A new assignment has been posted for next week,A new assignment has been posted for next week.,Medium,Short sound,True
+N055,University Portal,University,A course announcement is available to read,A course announcement is available to read.,Medium,Short sound,True
+N056,Bank App,Banking,Your monthly account statement is ready,Your monthly account statement is ready.,Medium,Short sound,True
+N057,Shopping App,Shopping,Your order has shipped and is expected this week,Your order has shipped and is expected this week.,Medium,Short sound,True
+N058,Social App,Social media,A friend sent you a message,A friend sent you a message.,Medium,Short sound,True
+N059,News App,News,Your daily technology news digest is available,Your daily technology news digest is available.,Medium,Short sound,True
+N060,Health App,Health,Your annual check-up is scheduled for next month,Your annual check-up is scheduled for next month.,Medium,Short sound,True
+N061,Airline App,Travel,Online check-in is available for your upcoming trip,Online check-in is available for your upcoming trip.,Medium,Short sound,True
+N062,Work Chat,Work,A colleague mentioned you in a project discussion,A colleague mentioned you in a project discussion.,Medium,Short sound,True
+N063,Email Client,Email,A team member asked when you are available,A team member asked when you are available.,Medium,Short sound,True
+N064,Calendar App,Calendar,Your event starts in two hours,Your event starts in two hours.,Medium,Short sound,True
+N065,University Portal,University,The library has extended weekend hours,The library has extended weekend hours.,Medium,Short sound,True
+N066,Bank App,Banking,Your payment was processed successfully,Your payment was processed successfully.,Medium,Short sound,True
+N067,Work Chat,Team messages,A teammate added comments to the shared document,A teammate added comments to the shared document.,Medium,Short sound,True
+N068,Email Client,Email,A meeting summary is ready for review,A meeting summary is ready for review.,Medium,Short sound,True
+N069,Calendar App,Calendar,A reminder for tomorrow's appointment,A reminder for tomorrow's appointment.,Medium,Short sound,True
+N070,App Notification,Other,A software update is available to install,A software update is available to install.,Medium,Short sound,True
+N071,Calendar App,Calendar,Your project meeting is scheduled for tomorrow at 2 PM (sample 21),Your project meeting is scheduled for tomorrow at 2 PM (sample 21).,Medium,Short sound,True
+N072,Work Chat,Team messages,Your teammate shared an update about the project (sample 22),Your teammate shared an update about the project (sample 22).,Medium,Short sound,True
+N073,Email Client,Email,Your professor shared lecture notes for this week (sample 23),Your professor shared lecture notes for this week (sample 23).,Medium,Short sound,True
+N074,University Portal,University,A new assignment has been posted for next week (sample 24),A new assignment has been posted for next week (sample 24).,Medium,Short sound,True
+N075,University Portal,University,A course announcement is available to read (sample 25),A course announcement is available to read (sample 25).,Medium,Short sound,True
+N076,Bank App,Banking,Your monthly account statement is ready (sample 26),Your monthly account statement is ready (sample 26).,Medium,Short sound,True
+N077,Shopping App,Shopping,Your order has shipped and is expected this week (sample 27),Your order has shipped and is expected this week (sample 27).,Medium,Short sound,True
+N078,Social App,Social media,A friend sent you a message (sample 28),A friend sent you a message (sample 28).,Medium,Short sound,True
+N079,News App,News,Your daily technology news digest is available (sample 29),Your daily technology news digest is available (sample 29).,Medium,Short sound,True
+N080,Health App,Health,Your annual check-up is scheduled for next month (sample 30),Your annual check-up is scheduled for next month (sample 30).,Medium,Short sound,True
+N081,Airline App,Travel,Online check-in is available for your upcoming trip (sample 31),Online check-in is available for your upcoming trip (sample 31).,Medium,Short sound,True
+N082,Work Chat,Work,A colleague mentioned you in a project discussion (sample 32),A colleague mentioned you in a project discussion (sample 32).,Medium,Short sound,True
+N083,Email Client,Email,A team member asked when you are available (sample 33),A team member asked when you are available (sample 33).,Medium,Short sound,True
+N084,Calendar App,Calendar,Your event starts in two hours (sample 34),Your event starts in two hours (sample 34).,Medium,Short sound,True
+N085,University Portal,University,The library has extended weekend hours (sample 35),The library has extended weekend hours (sample 35).,Medium,Short sound,True
+N086,Bank App,Banking,Your payment was processed successfully (sample 36),Your payment was processed successfully (sample 36).,Medium,Short sound,True
+N087,Work Chat,Team messages,A teammate added comments to the shared document (sample 37),A teammate added comments to the shared document (sample 37).,Medium,Short sound,True
+N088,Email Client,Email,A meeting summary is ready for review (sample 38),A meeting summary is ready for review (sample 38).,Medium,Short sound,True
+N089,Calendar App,Calendar,A reminder for tomorrow's appointment (sample 39),A reminder for tomorrow's appointment (sample 39).,Medium,Short sound,True
+N090,App Notification,Other,A software update is available to install (sample 40),A software update is available to install (sample 40).,Medium,Short sound,True
+N091,Calendar App,Calendar,Your project meeting is scheduled for tomorrow at 2 PM (sample 41),Your project meeting is scheduled for tomorrow at 2 PM (sample 41).,Medium,Short sound,True
+N092,Work Chat,Team messages,Your teammate shared an update about the project (sample 42),Your teammate shared an update about the project (sample 42).,Medium,Short sound,True
+N093,Email Client,Email,Your professor shared lecture notes for this week (sample 43),Your professor shared lecture notes for this week (sample 43).,Medium,Short sound,True
+N094,University Portal,University,A new assignment has been posted for next week (sample 44),A new assignment has been posted for next week (sample 44).,Medium,Short sound,True
+N095,University Portal,University,A course announcement is available to read (sample 45),A course announcement is available to read (sample 45).,Medium,Short sound,True
+N096,Bank App,Banking,Your monthly account statement is ready (sample 46),Your monthly account statement is ready (sample 46).,Medium,Short sound,True
+N097,Shopping App,Shopping,Your order has shipped and is expected this week (sample 47),Your order has shipped and is expected this week (sample 47).,Medium,Short sound,True
+N098,Social App,Social media,A friend sent you a message (sample 48),A friend sent you a message (sample 48).,Medium,Short sound,True
+N099,News App,News,Your daily technology news digest is available (sample 49),Your daily technology news digest is available (sample 49).,Medium,Short sound,True
+N100,Health App,Health,Your annual check-up is scheduled for next month (sample 50),Your annual check-up is scheduled for next month (sample 50).,Medium,Short sound,True
+N101,Shopping App,Shopping,Flash sale: save 20% on selected accessories today,Flash sale: save 20% on selected accessories today.,Low,Silent inbox,True
+N102,Shopping App,Shopping,A new seasonal collection is available,A new seasonal collection is available.,Low,Silent inbox,True
+N103,Social App,Social media,Someone liked your recent photo,Someone liked your recent photo.,Low,Silent inbox,True
+N104,Social App,Social media,You have a new follower,You have a new follower.,Low,Silent inbox,True
+N105,News App,News,Read today's entertainment headlines,Read today's entertainment headlines.,Low,Silent inbox,True
+N106,News App,News,Your weekly lifestyle newsletter is ready,Your weekly lifestyle newsletter is ready.,Low,Silent inbox,True
+N107,Email Client,Email,A store newsletter has arrived,A store newsletter has arrived.,Low,Silent inbox,True
+N108,Shopping App,Shopping,Recommended products picked for you,Recommended products picked for you.,Low,Silent inbox,True
+N109,Social App,Social media,A page you follow posted a new update,A page you follow posted a new update.,Low,Silent inbox,True
+N110,News App,News,This week's popular stories are available,This week's popular stories are available.,Low,Silent inbox,True
+N111,App Notification,Other,Discover new features in the latest app update,Discover new features in the latest app update.,Low,Silent inbox,True
+N112,Shopping App,Shopping,An item on your wishlist is now on sale,An item on your wishlist is now on sale.,Low,Silent inbox,True
+N113,Social App,Social media,A contact shared a public post,A contact shared a public post.,Low,Silent inbox,True
+N114,Email Client,Email,Your monthly product digest is available,Your monthly product digest is available.,Low,Silent inbox,True
+N115,App Notification,Other,Take a look at our latest tips and suggestions,Take a look at our latest tips and suggestions.,Low,Silent inbox,True
+N116,News App,News,A celebrity interview is now available,A celebrity interview is now available.,Low,Silent inbox,True
+N117,Shopping App,Shopping,Browse this week's featured products,Browse this week's featured products.,Low,Silent inbox,True
+N118,Social App,Social media,A creator you follow posted a new video,A creator you follow posted a new video.,Low,Silent inbox,True
+N119,Email Client,Email,A promotional email is waiting in your inbox,A promotional email is waiting in your inbox.,Low,Silent inbox,True
+N120,App Notification,Other,Try these optional app customization tips,Try these optional app customization tips.,Low,Silent inbox,True
+N121,Shopping App,Shopping,Flash sale: save 20% on selected accessories today (sample 21),Flash sale: save 20% on selected accessories today (sample 21).,Low,Silent inbox,True
+N122,Shopping App,Shopping,A new seasonal collection is available (sample 22),A new seasonal collection is available (sample 22).,Low,Silent inbox,True
+N123,Social App,Social media,Someone liked your recent photo (sample 23),Someone liked your recent photo (sample 23).,Low,Silent inbox,True
+N124,Social App,Social media,You have a new follower (sample 24),You have a new follower (sample 24).,Low,Silent inbox,True
+N125,News App,News,Read today's entertainment headlines (sample 25),Read today's entertainment headlines (sample 25).,Low,Silent inbox,True
+N126,News App,News,Your weekly lifestyle newsletter is ready (sample 26),Your weekly lifestyle newsletter is ready (sample 26).,Low,Silent inbox,True
+N127,Email Client,Email,A store newsletter has arrived (sample 27),A store newsletter has arrived (sample 27).,Low,Silent inbox,True
+N128,Shopping App,Shopping,Recommended products picked for you (sample 28),Recommended products picked for you (sample 28).,Low,Silent inbox,True
+N129,Social App,Social media,A page you follow posted a new update (sample 29),A page you follow posted a new update (sample 29).,Low,Silent inbox,True
+N130,News App,News,This week's popular stories are available (sample 30),This week's popular stories are available (sample 30).,Low,Silent inbox,True
+N131,App Notification,Other,Discover new features in the latest app update (sample 31),Discover new features in the latest app update (sample 31).,Low,Silent inbox,True
+N132,Shopping App,Shopping,An item on your wishlist is now on sale (sample 32),An item on your wishlist is now on sale (sample 32).,Low,Silent inbox,True
+N133,Social App,Social media,A contact shared a public post (sample 33),A contact shared a public post (sample 33).,Low,Silent inbox,True
+N134,Email Client,Email,Your monthly product digest is available (sample 34),Your monthly product digest is available (sample 34).,Low,Silent inbox,True
+N135,App Notification,Other,Take a look at our latest tips and suggestions (sample 35),Take a look at our latest tips and suggestions (sample 35).,Low,Silent inbox,True
+N136,News App,News,A celebrity interview is now available (sample 36),A celebrity interview is now available (sample 36).,Low,Silent inbox,True
+N137,Shopping App,Shopping,Browse this week's featured products (sample 37),Browse this week's featured products (sample 37).,Low,Silent inbox,True
+N138,Social App,Social media,A creator you follow posted a new video (sample 38),A creator you follow posted a new video (sample 38).,Low,Silent inbox,True
+N139,Email Client,Email,A promotional email is waiting in your inbox (sample 39),A promotional email is waiting in your inbox (sample 39).,Low,Silent inbox,True
+N140,App Notification,Other,Try these optional app customization tips (sample 40),Try these optional app customization tips (sample 40).,Low,Silent inbox,True
+N141,Shopping App,Shopping,Flash sale: save 20% on selected accessories today (sample 41),Flash sale: save 20% on selected accessories today (sample 41).,Low,Silent inbox,True
+N142,Shopping App,Shopping,A new seasonal collection is available (sample 42),A new seasonal collection is available (sample 42).,Low,Silent inbox,True
+N143,Social App,Social media,Someone liked your recent photo (sample 43),Someone liked your recent photo (sample 43).,Low,Silent inbox,True
+N144,Social App,Social media,You have a new follower (sample 44),You have a new follower (sample 44).,Low,Silent inbox,True
+N145,News App,News,Read today's entertainment headlines (sample 45),Read today's entertainment headlines (sample 45).,Low,Silent inbox,True
+N146,News App,News,Your weekly lifestyle newsletter is ready (sample 46),Your weekly lifestyle newsletter is ready (sample 46).,Low,Silent inbox,True
+N147,Email Client,Email,A store newsletter has arrived (sample 47),A store newsletter has arrived (sample 47).,Low,Silent inbox,True
+N148,Shopping App,Shopping,Recommended products picked for you (sample 48),Recommended products picked for you (sample 48).,Low,Silent inbox,True
+N149,Social App,Social media,A page you follow posted a new update (sample 49),A page you follow posted a new update (sample 49).,Low,Silent inbox,True
+N150,News App,News,This week's popular stories are available (sample 50),This week's popular stories are available (sample 50).,Low,Silent inbox,True
